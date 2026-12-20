@@ -30,7 +30,7 @@ The application supports secure authentication, role-based authorization, produc
 * Order status management
 * MVC architecture
 * RESTful API design
-* MongoDB database integration
+* MongoDB database integrations
 
 ### Frontend
 
